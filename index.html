@@ -11,7 +11,7 @@
   // the Ras El Hekma page comes in its own file: at once if the link asks for it, otherwise quietly after this page is ready
   var base=new URL('assets/',document.baseURI).href,cbs=[],state=0,tries=0;
   function add(){
-    var s=document.createElement('script');s.src=base+'ras-el-hekma-00e59b39298c.js'+(tries?'?r='+tries:'');
+    var s=document.createElement('script');s.src=base+'ras-el-hekma-c7cee9b318e1.js'+(tries?'?r='+tries:'');
     s.onload=function(){if(window.__emyRhPage)end(true);else s.onerror()};
     s.onerror=function(){s.remove();if(++tries<4)setTimeout(add,tries*1200);else end(false)};
     document.head.appendChild(s);
